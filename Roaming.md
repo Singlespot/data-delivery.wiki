@@ -1,6 +1,6 @@
-Roaming data are GPS events collected at a high frequency used to profile daily users movements.
+Roaming data are GPS events collected at a high frequency used to profile daily users' movements.
 
-The following table provides an overview of the fields that are collected and transmitted to Singlespot Partners.
+The following table provides an overview of the fields that are collected and transmitted to SingleSpot Partners.
 
 |Parameter|Description|Type|Example|
 |---|---|---|---|
@@ -12,8 +12,8 @@ The following table provides an overview of the fields that are collected and tr
 |`date`|A corrected version of the UTC timestamp to avoid local time manipulations or errors that could happen on devices.|Timestamp|`2019-01-01 01:02:03`|
 |`timezone`|The device timezone determined when the event was captured, in minutes.|Integer|60|
 |`geomedia_consent`|Determined if the data can be used for targetted advertising.|Boolean|`True`|
-|`geodata_consent`|Determined if the data can be used for statistic analysis and marketting purposes.|Boolean|`False`|
+|`geodata_consent`|Determined if the data can be used for statistical and marketing analyses.|Boolean|`False`|
 |`os`|Operating system of the device.|String `[and, ios]`|`and`|
 |`created_at`|Database timestamp at which the event was created.|Timestamp|`2019-01-01 01:02:03`|
 
-As this is a new design of the current dat model, the local_date field might be missing and only the date field migth be present. In this case, the date field is the local timestamp collected on the device.
+As this is a new design of the current data model, the local_date field might be missing and only the date field might be present. In this case, the date field is the local timestamp collected on the device.
