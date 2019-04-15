@@ -15,5 +15,3 @@ The following table provides an overview of the fields that are collected and tr
 |`geodata_consent`||Boolean|`False`|`False`|
 |`os`|Operating system of the device.|String `[and, ios]`|`and`|`ios`|
 |`created_at`|Database timestamp at which the event was created.|Timestamp|`2019-01-01 01:02:03`|`2019-01-01 01:02:03`|
-
-|`custom_attributes`|A custom optional map of additional data, not used so far|Map<String, String>|||
