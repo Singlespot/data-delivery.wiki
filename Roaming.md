@@ -17,5 +17,5 @@ The following table provides an overview of the fields that are collected and tr
 |`created_at`|Database timestamp at which the event was created.|Timestamp|`2019-01-01 01:02:03`|
 
 
-# Notes
+## Notes
 As this is a new design of the current data model, the local_date field might be missing and only the date field might be present. In this case, the date field is the local timestamp collected on the device.
