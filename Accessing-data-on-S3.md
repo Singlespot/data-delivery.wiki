@@ -18,10 +18,14 @@ Here is a small example of how to use to access the data:
 # List directories
 aws s3 ls s3://data-stream-partners-sink/{your-aws-role-username}/
 
-# Download directories / files
+# Download directories
 aws s3 cp --recursive s3://data-stream-partners-sink/{your-aws-role-username}/path/to/the/desired/directory/ .
+
+# Download files
 aws s3 cp s3://data-stream-partners-sink/{your-aws-role-username}/path/to/the/desired/file.json.gz .
 ```
+
+You can also use the `sync` argument to replace `cp`, see the documentation for the options.
 
 ## S3Browser (Windows)
 
