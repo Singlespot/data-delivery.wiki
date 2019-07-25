@@ -1,3 +1,5 @@
+_A.K.A Locations, GeoPositions, Signals_
+
 Roaming data are GPS events collected at a high frequency used to profile daily users' movements.
 
 The following table provides an overview of the fields that are collected and transmitted to SingleSpot Partners.
@@ -15,7 +17,3 @@ The following table provides an overview of the fields that are collected and tr
 |`os`|Operating system of the device.|String `[and, ios]`|`and`|
 |`id`| Hash generated from a couple of attributes listed above.|String|`3d7f5562148a5d8ea8c9bfb775d08a53f1a42049`|
 |`created_at`|Database timestamp at which the event was created.|Timestamp|`2019-01-01 01:02:03`|
-
-
-## Notes
-As this is a new design of the current data model, the local_date field might be missing and only the date field might be present. In this case, the date field is the local timestamp collected on the device.
