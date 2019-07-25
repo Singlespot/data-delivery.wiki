@@ -2,7 +2,7 @@
 
 In order to access data from Singlespot Data Delivery system, make sure that you have credentials granted by Singlepsot before hand.
 
-## Why S3 ?
+## Why AWS S3 ?
 
 Singlespot Data Delivery use S3 as default storage.
 
