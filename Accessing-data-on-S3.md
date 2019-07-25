@@ -44,8 +44,7 @@ The steps to access your data on S3 with S3Browser:
 ## Cyberduck (Mac OS / Windows)
 
 On Mac Os, we use [Cyberduck](https://cyberduck.io/) as it is not as user-friendly than the last one.
-
-You will need to create a bookmark as the _open connection window_ does not allow that many options.
+You will need to create a bookmark as the `open connection` window does not allow that many options.
 
 The steps to access your data on S3 with Cyberduck:
 
