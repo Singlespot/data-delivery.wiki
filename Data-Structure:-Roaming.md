@@ -22,4 +22,4 @@ The following table provides an overview of the fields that are collected and tr
 
 ## File format
 
-The default format is **json** and teh default encryption is **gzip**. If you are interested in any other formats or encryption, please contact [Singlespot](:mailto:support@singlespot.com) to asses the feasability and pricing.
+The default format is **json** and teh default encryption is **gzip**. If you are interested in any other formats or encryption, please contact [Singlespot](mailto:support@singlespot.com) to asses the feasability and pricing.
