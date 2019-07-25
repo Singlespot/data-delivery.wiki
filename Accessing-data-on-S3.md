@@ -57,7 +57,7 @@ The steps to access your data on S3 with Cyberduck:
 
 ## Code integration
 
-AWS provide many sdk available in many programming languages.
+AWS provide many SDK available in many programming languages.
 
 This section will demonstrate how to access your data using Python and the [boto3 library](https://boto3.amazonaws.com/v1/documentation/api/latest/index.html).
 
