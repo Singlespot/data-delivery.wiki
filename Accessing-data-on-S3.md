@@ -91,17 +91,5 @@ if __name__ == '__main__':
     )
     response = s3.download_file('data-stream-partners-sink', 'path/inside/the/bucket/to/file.json.gz', 'myfile.json.gz')
 ```
-### Downloading a single file
-```python
-import boto3
-
-if __name__ == '__main__':
-    s3 = boto3.client(
-        's3',
-        aws_access_key_id="YOUR_AWS_KEY_ID",
-        aws_secret_access_key="YOUR_AWS_SECRET_KEY"
-    )
-    response = s3.download_file('data-stream-partners-sink', 'path/inside/the/bucket/to/file.json.gz', 'myfile.json.gz')
-```
 
 Now, you can play with boto3 to do more advanced integration. Boto3 supports a large part of every AWS API, S3 in particular.
