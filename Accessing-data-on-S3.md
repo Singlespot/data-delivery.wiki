@@ -33,7 +33,7 @@ The steps to access your data on S3 with S3Browser:
 * **Accounts** -> **Add new account...**     -> _Insert the credentials given by Singlespot._
 * **Buckets**  -> **Add External Bucket...** -> _data-stream-partners-sink/{your-aws-role-username}_
 
-## Cyberduck (Mac OS, available on App Store or Direct Download / Windows)
+## Cyberduck (Mac OS / Windows)
 
 On Mac Os, we use [Cyberduck](https://cyberduck.io/) as it is not as user-friendly than the last one.
 You will need to create a bookmark as the _open connection window_ does not allow that many options.
