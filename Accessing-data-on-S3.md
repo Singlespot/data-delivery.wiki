@@ -47,3 +47,51 @@ The steps to access your data on S3 with Cyberduck:
 * **Path** -> _data-stream-partners-sink/{your-aws-role-username}/_
 
 ## Code integration
+
+AWS provide many sdk available in many programming languages.
+This section will demonstrate how to access your data using Python and the [boto3 library](https://boto3.amazonaws.com/v1/documentation/api/latest/index.html).
+
+### Listing a directory content.
+```python
+# This is a partial listing. It should be enough for checking and understanding the content of a directory.
+# To understand why, read list_objects_v2 documentation.
+import boto3
+
+
+if __name__ == '__main__':
+    s3 = boto3.client(
+        's3',
+        aws_access_key_id="YOUR_AWS_KEY_ID",
+        aws_secret_access_key="YOUR_AWS_SECRET_KEY"
+    )
+    response = s3.list_objects_v2(Bucket='data-stream-partners-sink', Prefix='aws_role_username/path/to/what/you/want')
+    for item in response['Contents']:
+        print(item['Key'])
+```
+
+### Downloading a single file
+```python
+import boto3
+
+if __name__ == '__main__':
+    s3 = boto3.client(
+        's3',
+        aws_access_key_id="YOUR_AWS_KEY_ID",
+        aws_secret_access_key="YOUR_AWS_SECRET_KEY"
+    )
+    response = s3.download_file('data-stream-partners-sink', 'path/inside/the/bucket/to/file.json.gz', 'myfile.json.gz')
+```
+### Downloading a single file
+```python
+import boto3
+
+if __name__ == '__main__':
+    s3 = boto3.client(
+        's3',
+        aws_access_key_id="YOUR_AWS_KEY_ID",
+        aws_secret_access_key="YOUR_AWS_SECRET_KEY"
+    )
+    response = s3.download_file('data-stream-partners-sink', 'path/inside/the/bucket/to/file.json.gz', 'myfile.json.gz')
+```
+
+Now, you can play with boto3 to do more advanced integration. Boto3 supports a large part of every AWS API, S3 in particular.
