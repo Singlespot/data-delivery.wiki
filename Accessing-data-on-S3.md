@@ -6,7 +6,7 @@ In order to access data from Singlespot Data Delivery system, make sure that you
 
 Singlespot Data Delivery use S3 as default storage.
 
-If you want another solution, please contact us in order to discuss the possibility and pricing.
+If you want another solution, please [contact us](support@singlespot.com) in order to discuss the possibility and pricing.
 
 ## AWS CLI
 
