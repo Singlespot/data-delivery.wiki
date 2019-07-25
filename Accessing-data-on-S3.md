@@ -47,4 +47,3 @@ The steps to access your data on S3 with Cyberduck:
 * **Path** -> _data-stream-partners-sink/{your-aws-role-username}/_
 
 ## Code integration
-
