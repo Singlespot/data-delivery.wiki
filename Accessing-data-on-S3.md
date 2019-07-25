@@ -1,6 +1,6 @@
 ## Preparation
 
-In order to access data from Singlespot Data Delivery system, make sure that you have access and credentials granted by Singlepsot before hand.
+In order to access data from Singlespot Data Delivery system, make sure that you have credentials granted by Singlepsot before hand.
 
 ## Why S3 ?
 
