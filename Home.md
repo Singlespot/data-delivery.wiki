@@ -1,7 +1,7 @@
 # Introduction
 
-This documentation aims to help Singlespot partners which subscribed to Singlespot data delivery system.
+This documentation aims to help Singlespot clients subscribed to Singlespot Data Delivery system.
 
-## Accesing Singlespot Data / Subscribing to Singlespot Data Delivery
+## Subscribing to Singlespot Data Delivery
 
 If you are interested in accessing Singlespot data, please mail [contact@singlespot.com](mailto:contact@singlespot.com).
