@@ -23,7 +23,7 @@ aws s3 cp --recursive s3://data-stream-partners-sink/{your-aws-role-username}/pa
 aws s3 cp s3://data-stream-partners-sink/{your-aws-role-username}/path/to/the/desired/file.json.gz .
 ```
 
-## Windows
+## S3Browser (Windows)
 
 One of the third-party tools we recommend for browsing and downloading files from S3 on Windows is [S3Browser](http://s3browser.com/).
 It offer a great support of the S3 Api and more functionnality than the online interface.
@@ -33,7 +33,16 @@ The steps to access your data on S3 with S3Browser:
 * **Accounts** -> **Add new account...**     -> _Insert the credentials given by Singlespot._
 * **Buckets**  -> **Add External Bucket...** -> _data-stream-partners-sink/{your-aws-role-username}_
 
-## MAC
+## Cyberduck (Mac OS, available on App Store or Direct Download / Windows)
+
+On Mac Os, we use [Cyberduck](https://cyberduck.io/) as it is not as user-friendly than the last one.
+You will need to create a bookmark as the _open connection window_ does not allow that many options.
+
+* **Bookmark** -> **New Bookmark**
+* **Protocol** -> **Amazon S3**
+* **Server Url** -> _data-stream-partners-sink.s3.amazonaws.com_
+* **Access Key ID** -> Credentials given by Singlespot
+* **Path** -> _data-stream-partners-sink/{your-aws-role-username}/_
 
 ## Code integration
 
