@@ -25,6 +25,15 @@ aws s3 cp s3://data-stream-partners-sink/{your-aws-role-username}/path/to/the/de
 
 ## Windows
 
+One of the third-party tools we recommend for browsing and downloading files from S3 on Windows is [S3Browser](http://s3browser.com/).
+It offer a great support of the S3 Api and more functionnality than the online interface.
+
+The steps to access your data on S3 with S3Browser:
+
+* **Accounts** -> **Add new account...**     -> _Insert the credentials given by Singlespot._
+* **Buckets**  -> **Add External Bucket...** -> _data-stream-partners-sink/{your-aws-role-username}_
+
 ## MAC
 
 ## Code integration
+
