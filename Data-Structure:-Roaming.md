@@ -2,6 +2,8 @@ _A.K.A Locations, GeoPositions, Signals, etc_
 
 Roaming data are GPS events collected at a high frequency used to profile daily users' movements.
 
+## Fields
+
 The following table provides an overview of the fields that are collected and transmitted to SingleSpot Partners.
 
 |Parameter|Description|Type|Example|
@@ -17,3 +19,7 @@ The following table provides an overview of the fields that are collected and tr
 |`os`|Operating system of the device.|String `[and, ios]`|`and`|
 |`id`| Hash generated from a couple of attributes listed above.|String|`3d7f5562148a5d8ea8c9bfb775d08a53f1a42049`|
 |`created_at`|Database timestamp at which the event was created.|Timestamp|`2019-01-01 01:02:03`|
+
+## File format
+
+The default format is **json** and teh default encryption is **gzip**. If you are interested in any other formats or encryption, please contact [Singlespot](:mailto:support@singlespot.com) to asses the feasability and pricing.
