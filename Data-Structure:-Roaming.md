@@ -8,7 +8,7 @@ The following table provides an overview of the fields that are collected and tr
 
 |Parameter|Description|Type & Example|
 |:---:|:---:|:---:|
-|sptId|Custom identifier due to GDPR in case of ad opt-out.|String (UUID)<br>`6a490c00-6c0f-49ab-`<br>`9982-d932b5db60e9`|
+|sptId|Custom identifier due to [GDPR](https://en.wikipedia.org/wiki/General_Data_Protection_Regulation) in case of ad opt-out.|String (UUID)<br>`6a490c00-6c0f-49ab-`<br>`9982-d932b5db60e9`|
 |uuid|Advertising identifier (IDFA/GAID), `00000000-0000-0000-0000-000000000000` in case of ad opt-out in the device settings.|String (UUID)<br>`6a490c00-6c0f-49ab-`<br>`9982-d932b5db60e9`|
 |latitude|Latitude of the device in degrees|Decimal<br>`48.869709 `|
 |longitude|Longitude of the device in degrees|Decimal<br>`2.329978`|
