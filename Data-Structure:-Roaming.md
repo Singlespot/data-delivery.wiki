@@ -21,7 +21,7 @@ The following table provides an overview of the fields that are collected and tr
 |consentMedia|Determine wether the data can be used for targetted advertising.|Boolean<br>`True`|
 |consentData|Determine wether the data can be used for statistical and marketing analyses.|Boolean<br>`False`|
 |os|Operating system of the device.|String `[and, ios]`<br>`and`|
-|eventId| Hash generated from a couple of attributes listed above.|String<br>`3d7f5562148a5d8ea8c9b`<br>`fb775d08a53f1a42049`|
+|eventId| a [Hash](https://en.wikipedia.org/wiki/Hash_function) generated from some attributes listed above for each data point.|String<br>`3d7f5562148a5d8ea8c9b`<br>`fb775d08a53f1a42049`|
 
 
 ## File format
