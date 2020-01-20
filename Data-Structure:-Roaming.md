@@ -7,7 +7,7 @@ Roaming data are GPS events collected at a high frequency used to profile daily 
 The following table provides an overview of the fields that are collected and transmitted to SingleSpot Partners.
 
 |Parameter|Description|Type & Example|
-|---|---|---|
+|:---:|:---:|:---:|
 |`sptId`|Custom identifier due to RGPD in case of ad opt-out.|String (UUID)<br>`6a490c00-6c0f-49ab-9982-d932b5db60e9`|
 |`uuid`|Advertising identifier (IDFA/GAID), `00000000-0000-0000-0000-000000000000` in case of ad opt-out in the device settings.|String (UUID)<br>`6a490c00-6c0f-49ab-9982-d932b5db60e9`|
 |`latitude`|Latitude of the device in degrees|Decimal<br>`48.869709 `|
