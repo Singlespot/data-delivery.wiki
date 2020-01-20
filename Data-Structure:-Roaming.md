@@ -8,13 +8,13 @@ The following table provides an overview of the fields that are collected and tr
 
 |Parameter|Description|Type & Example|
 |:---:|:---:|:---:|
-|sptId|Custom identifier due to RGPD in case of ad opt-out.|String (UUID)<br>`6a490c00-6c0f-49ab-`<br>`9982-d932b5db60e9`|
+|sptId|Custom identifier due to GDPR in case of ad opt-out.|String (UUID)<br>`6a490c00-6c0f-49ab-`<br>`9982-d932b5db60e9`|
 |uuid|Advertising identifier (IDFA/GAID), `00000000-0000-0000-0000-000000000000` in case of ad opt-out in the device settings.|String (UUID)<br>`6a490c00-6c0f-49ab-`<br>`9982-d932b5db60e9`|
 |latitude|Latitude of the device in degrees|Decimal<br>`48.869709 `|
 |longitude|Longitude of the device in degrees|Decimal<br>`2.329978`|
 |accuracy|The horizontal accuracy of the GPS position captured, measured in meters.|Integer<br>`12`|
 |speed|Distance traveled between two GPS position over the time between the two signals.|Float<br>`4.8217325`|
-|iabConsentString|Compressed binary representation of the consent given by the device user at the time. More information about IAB technical specification [here](https://github.com/InteractiveAdvertisingBureau/GDPR-Transparency-and-Consent-Framework).|String<br>`BOr34J6Or34NUDUAWBENC0-AAAAtGAFACEAHwAjgBswEcg`|
+|iabConsentString|Compressed/Binary representation of the consents given by the device user. More information about IAB format specifications [here](https://github.com/InteractiveAdvertisingBureau/GDPR-Transparency-and-Consent-Framework).|String<br>`BOr34J6Or34NUDUAWBENC0-AAAAtGAFACEAHwAjgBswEcg`|
 |systemVersion|Revision number which represents the operating system's version running at the moment.|String<br>`13.2.2`|
 |deviceModel|The model and manufacturer as given by the device operating system.|String<br>`Sony J9210`|
 |eventDate|The timestamp of the device at which the location was captured.|Timestamp<br>`2019-01-01 01:02:03`|
