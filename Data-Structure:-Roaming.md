@@ -14,8 +14,8 @@ The following table provides an overview of the fields that are collected and tr
 |longitude|Longitude of the device in degrees|Decimal<br>`2.329978`|
 |accuracy|The horizontal accuracy of the GPS position captured, measured in meters.|Integer<br>`12`|
 |speed|Distance traveled between two GPS position over the time between the two signals.|Float<br>`4.8217325`|
-|iabConsentString|||
-|systemVersion|Revision number which represents the operating system's version running at the moment.|String<br>'13.2.2'|
+|iabConsentString|Compressed binary representation of the consent given by the device user at the time. More information about IAB technical specification [here](https://github.com/InteractiveAdvertisingBureau/GDPR-Transparency-and-Consent-Framework).|String<br>`BOr34J6Or34NUDUAWBENC0-AAAAtGAFACEAHwAjgBswEcg`|
+|systemVersion|Revision number which represents the operating system's version running at the moment.|String<br>`13.2.2`|
 |deviceModel|The model and manufacturer as given by the device operating system.|String<br>`Sony J9210`|
 |eventDate|The timestamp of the device at which the location was captured.|Timestamp<br>`2019-01-01 01:02:03`|
 |consentMedia|Determined if the data can be used for targetted advertising.|Boolean<br>`True`|
