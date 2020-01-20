@@ -17,7 +17,7 @@ The following table provides an overview of the fields that are collected and tr
 |iabConsentString|Compressed/Binary representation of the consents given by the device user. More information about IAB format specifications [here](https://github.com/InteractiveAdvertisingBureau/GDPR-Transparency-and-Consent-Framework).|String<br>`BOr34J6Or34NUDUAWBENC0-AAAAtGAFACEAHwAjgBswEcg`|
 |systemVersion|Revision number which represents the operating system's version running at the moment.|String<br>`13.2.2`|
 |deviceModel|The model and manufacturer as given by the device operating system.|String<br>`Sony J9210`|
-|eventDate|The timestamp of the device at which the location was captured.|Timestamp<br>`2019-01-01 01:02:03`|
+|eventDate|The timestamp collected from the operating system when the location was captured.|Timestamp<br>`2019-01-01 01:02:03`|
 |consentMedia|Determined if the data can be used for targetted advertising.|Boolean<br>`True`|
 |consentData|Determined if the data can be used for statistical and marketing analyses.|Boolean<br>`False`|
 |os|Operating system of the device.|String `[and, ios]`<br>`and`|
