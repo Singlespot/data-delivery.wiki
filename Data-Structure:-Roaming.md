@@ -8,8 +8,8 @@ The following table provides an overview of the fields that are collected and tr
 
 |Parameter|Description|Type & Example|
 |:---:|:---:|:---:|
-|`sptId`|Custom identifier due to RGPD in case of ad opt-out.|String (UUID)<br>`6a490c00-6c0f-49ab-9982-d932b5db60e9`|
-|`uuid`|Advertising identifier (IDFA/GAID), `00000000-0000-0000-0000-000000000000` in case of ad opt-out in the device settings.|String (UUID)<br>`6a490c00-6c0f-49ab-9982-d932b5db60e9`|
+|`sptId`|Custom identifier due to RGPD in case of ad opt-out.|String (UUID)<br>`6a490c00-6c0f-49ab-`<br>`9982-d932b5db60e9`|
+|`uuid`|Advertising identifier (IDFA/GAID), `00000000-0000-0000-0000-000000000000` in case of ad opt-out in the device settings.|String (UUID)<br>`6a490c00-6c0f-49ab-`<br>`9982-d932b5db60e9`|
 |`latitude`|Latitude of the device in degrees|Decimal<br>`48.869709 `|
 |`longitude`|Longitude of the device in degrees|Decimal<br>`2.329978`|
 |`accuracy`|The horizontal accuracy of the GPS position captured, measured in meters.|Integer<br>`12`|
@@ -21,7 +21,7 @@ The following table provides an overview of the fields that are collected and tr
 |`consentMedia`|Determined if the data can be used for targetted advertising.|Boolean<br>`True`|
 |`consentData`|Determined if the data can be used for statistical and marketing analyses.|Boolean<br>`False`|
 |`os`|Operating system of the device.|String `[and, ios]`<br>`and`|
-|`eventId`| Hash generated from a couple of attributes listed above.|String<br>`3d7f5562148a5d8ea8c9bfb775d08a53f1a42049`|
+|`eventId`| Hash generated from a couple of attributes listed above.|String<br>`3d7f5562148a5d8ea8c9bfb775d`<br>`08a53f1a42049`|
 
 
 ## File format
