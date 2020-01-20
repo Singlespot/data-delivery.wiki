@@ -13,10 +13,10 @@ The following table provides an overview of the fields that are collected and tr
 |`latitude`|Latitude of the device in degrees|Decimal<br>`48.869709 `|
 |`longitude`|Longitude of the device in degrees|Decimal<br>`2.329978`|
 |`accuracy`|The horizontal accuracy of the GPS position captured, measured in meters.|Integer<br>`12`|
-|`speed`|||
+|`speed`|Distance traveled between two GPS position over the time between the two signals.|Float<br>`4.8217325`|
 |`iabConsentString`|||
-|`systemVersion`|||
-|`deviceModel`|||
+|`systemVersion`|Revision number which represents the operating system's version running at the moment.|String<br>'13.2.2'|
+|`deviceModel`|The model and manufacturer as given by the device operating system.|String<br>`Sony J9210`|
 |`eventDate`|The timestamp of the device at which the location was captured.|Timestamp<br>`2019-01-01 01:02:03`|
 |`consentMedia`|Determined if the data can be used for targetted advertising.|Boolean<br>`True`|
 |`consentData`|Determined if the data can be used for statistical and marketing analyses.|Boolean<br>`False`|
