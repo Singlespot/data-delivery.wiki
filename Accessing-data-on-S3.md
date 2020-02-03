@@ -15,6 +15,8 @@ AWS provide a CLI (Command Line Interface) which allows access to S3.
 * Installation documentation ([link](https://docs.aws.amazon.com/cli/latest/userguide/install-linux-al2017.html)).
 * Usage documentation ([link](https://docs.aws.amazon.com/cli/latest/reference/s3/index.html)).
 
+**Please make sure your region is set to : eu-west-1**
+
 Here is a small example of how to use to access the data:
 
 ```sh
